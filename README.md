@@ -274,4 +274,3 @@ project's contribution.
 
 If you use the pretrained baselines or the deployment flow, cite ST's model zoo alongside this
 repository.
-> （注：部分内容由豆包 AI 生成）
