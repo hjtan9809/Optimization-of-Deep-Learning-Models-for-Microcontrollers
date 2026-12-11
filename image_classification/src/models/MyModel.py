@@ -93,7 +93,7 @@ def get_scratch_model(input_shape: tuple = None, model_width: float = None, num_
     x = layers.Conv2D(num_classes,kernel_size=1, padding='same')(x)
     x = layers.Flatten()(x)
     output = layers.Activation('softmax')(x)
-    model = keras.Model(input,output,name="EmbeddedNetV1_width{}".format(model_width))
+    model = keras.Model(input,output,name="MyModel_width{}".format(model_width))
     return model
 
 def unfreeze_model(model):
